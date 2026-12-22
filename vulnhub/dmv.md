@@ -1,3 +1,7 @@
+### 準備
+- `~/tools/reverse-shell.txt`を作る
+- jafにreverse-shell.mdがあるのでコピーして貼り付ける
+
 ### 論点
 - BurpSuiteでrepeater
 - bashの空白`${IFS}`
